@@ -7,6 +7,9 @@
        budget and the photosensitivity/performance valve — but the
        base stylesheet marks their rows as touch-only, so PC players
        never see them. Show those rows on every platform.
+     · The score/re-roll HUD block can overlap the mobile DASH button
+       and intercept its touch. Let touches pass through its readouts
+       while keeping the PAUSE button interactive.
 
    Nothing here edits the base game; the fix is a stylesheet and a
    settings-open shim, so a new base build can be dropped in safely.
@@ -29,7 +32,11 @@
         "body:not(.touch) #glowRow," +
         "body:not(.touch) #juiceRow{display:flex!important}" +
         /* a device without a vibration motor has nothing to configure */
-        "body:not(.touch) #hapticsRow{display:none!important}";
+        "body:not(.touch) #hapticsRow{display:none!important}" +
+        /* HUD is click-through except for .score-wrap, whose readout area
+          can overlap the stock-positioned DASH/SEAL touch controls. */
+        "#scoreWrap{pointer-events:none!important}" +
+        "#scoreWrap #pauseBtn{pointer-events:auto!important}";
       document.head.appendChild(st);
     }
 

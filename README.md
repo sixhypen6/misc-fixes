@@ -3,7 +3,7 @@
 Desktop settings fixes, carrion tuning, and extra settings toggles.
 
 - **Mod ID:** `misc-fixes`
-- **Version:** `1`
+- **Version:** `1.01`
 - **Repository:** https://github.com/sixhypen6/misc-fixes
 
 ## Install

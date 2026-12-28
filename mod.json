@@ -3,7 +3,7 @@
   "name": "MISCELLANEOUS BUG FIXES",
   "author": "runegunmodloader · built-in",
   "description": "Desktop settings fixes, carrion tuning, and extra settings toggles.",
-  "version": 1,
+  "version": 1.01,
   "repo": "https://github.com/sixhypen6/misc-fixes",
   "glyph": "⚒",
   "color": "#ffd23d",
